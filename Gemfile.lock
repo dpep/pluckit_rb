@@ -6,7 +6,7 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    debug (1.13.2)
+    debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
     diff-lcs (1.6.2)
@@ -23,7 +23,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.3.0)
     prism (2.3.0-arm64-darwin)
-    rbs (4.4.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
